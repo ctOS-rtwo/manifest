@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="ctos-rtwo"
+            fetch="https://github.com/ctOS-rtwo/"
+            revision="lineage-24.0" />
+
+    <!-- Device -->
+    <project name="android_device_motorola_rtwo" path="device/motorola/rtwo" remote="ctos-rtwo" revision="axion-2.8" />
+    <project name="android_device_motorola_sm8550-common" path="device/motorola/sm8550-common" remote="ctos-rtwo" />
+
+    <!-- Kernel -->
+    <project name="android_kernel_motorola_sm8550" path="kernel/motorola/sm8550" remote="ctos-rtwo" clone-depth="1" />
+    <project name="android_kernel_motorola_sm8550-modules" path="kernel/motorola/sm8550-modules" remote="ctos-rtwo" clone-depth="1" />
+    <project name="android_kernel_motorola_sm8550-devicetrees" path="kernel/motorola/sm8550-devicetrees" remote="ctos-rtwo" clone-depth="1" />
+
+    <!-- Hardware -->
+    <project name="android_hardware_motorola" path="hardware/motorola" remote="ctos-rtwo" />
+
+    <!-- Vendor -->
+    <project name="proprietary_vendor_motorola_rtwo" path="vendor/motorola/rtwo" remote="ctos-rtwo" clone-depth="1" />
+    <project name="proprietary_vendor_motorola_sm8550-common" path="vendor/motorola/sm8550-common" remote="ctos-rtwo" clone-depth="1" />
+</manifest>
